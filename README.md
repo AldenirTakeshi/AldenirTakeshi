@@ -4,6 +4,8 @@
 
 Desenvolvedor Backend Java e Spring Boot, com experiência na construção de APIs REST, conteinerização com Docker e persistência em bancos relacionais. Conhecimentos em testes automatizados, arquitetura de software (SOLID, Clean Code) e fundamentos de nuvem (AWS).
 
+🌐 **Portfólio:** [aldenirtakeshi.vercel.app](https://aldenirtakeshi.vercel.app): projetos, trajetória e contato em um só lugar.
+
 ---
 
 ### 🛠️ Conhecimentos & Tecnologias
@@ -38,6 +40,7 @@ Desenvolvedor Backend Java e Spring Boot, com experiência na construção de AP
 ### 📫 Contato
 
 <p align="center">
+  <a href="https://aldenirtakeshi.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portf%C3%B3lio-10B981?style=flat&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/aldenir-dos-santos-060a51300/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.instagram.com/takeshitos_/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" /></a>
   <a href="mailto:aldenirtakeshi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
