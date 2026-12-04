@@ -27,12 +27,12 @@ Desenvolvedor Backend Java e Spring Boot, com experiência na construção de AP
 ### 📊 Estatísticas
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=AldenirTakeshi&show_icons=true&theme=radical&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AldenirTakeshi&layout=compact&langs_count=7&theme=radical"/>
+  <img height="165em" src="./profile/stats.svg"/>
+  <img height="165em" src="./profile/top-langs.svg"/>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AldenirTakeshi&theme=radical" />
+  <img width="100%" src="./profile/activity-graph.svg" />
 </p>
 
 ---
